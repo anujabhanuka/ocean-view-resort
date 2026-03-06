@@ -1,0 +1,98 @@
+/* ViewReservation.css */
+
+/* Page container */
+.view-reservation-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px 30px;
+  font-family: 'Arial', sans-serif;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.view-reservation-container h2 {
+  text-align: center;
+  color: #0077b6;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.view-reservation-container form {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.view-reservation-container input[type="text"] {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 250px;
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+.view-reservation-container button {
+  padding: 10px 20px;
+  background-color: #0077b6;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.view-reservation-container button:hover {
+  background-color: #023e8a;
+}
+
+/* Reservation details card */
+.reservation-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.reservation-card h3 {
+  color: #0077b6;
+  margin-bottom: 15px;
+}
+
+.reservation-card p {
+  margin: 5px 0;
+  font-size: 15px;
+}
+
+/* All reservations list */
+.reservation-list ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.reservation-list li {
+  padding: 8px 10px;
+  background-color: #e0f7fa;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.reservation-list li:hover {
+  background-color: #b2ebf2;
+  cursor: pointer;
+}
+
+/* No reservation message */
+.no-reservation {
+  color: red;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 10px;
+}

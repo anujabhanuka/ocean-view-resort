@@ -1,0 +1,35 @@
+.exit-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  font-family: 'Arial', sans-serif;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.exit-container h2 {
+  color: #0077b6;
+  margin-bottom: 15px;
+}
+
+.exit-container p {
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.logout-btn {
+  padding: 12px 25px;
+  font-size: 16px;
+  background-color: #d90429;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background-color: #9b021f;
+}
